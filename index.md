@@ -26,6 +26,9 @@ Experimenting using EEG and EOG signal processing and machine learning for autom
 ### -> Sign Language Recognition (Course Project: DSC 4109)
 Exploring video-based sign language recognition using deep learning architectures such as I3D, graph-based models (TGCN and PhonSSM).
 
+### -> Encrypted Communication model for Owner-Cloud-User System (Course Project: DSC 4111) 
+Built a system where, owner can train a model (in my case, a sleep stage predictor) and upload it to a cloud securely without worrying about the confidentiality of model parameters during communication. User can use this model to get results from the cloud without worrying about the confidentiality of the user query. 
+
 ### -> Comparative analysis of different RL algorithms on custom environment (Car automation) (Course Project: DSC 414)
 Experimented with *DQN*, *PPO*, *TRPO* in a gymnasium environment created by us using the gymnasium primitives.
 
