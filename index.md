@@ -15,13 +15,16 @@ I'm still learning, experimenting and building things. This website is where I'l
 
 ## What I'm working on right now
 
+### -> Navigation decision making model (Drosophila Brain)
+Experimenting on Central complex of the connectome available to see, if we can develop a model which can navigate through challenging environments
+
 ### -> Sleep Stage Prediction
 Experimenting using EEG and EOG signal processing and machine learning for automatic sleep-stage classification using the Sleep-EDF dataset.
 
+## Previously worked on
+
 ### -> Sign Language Recognition (Course Project: DSC 4109)
 Exploring video-based sign language recognition using deep learning architectures such as I3D, graph-based models (TGCN and PhonSSM).
-
-## Previously worked on
 
 ### -> Comparative analysis of different RL algorithms on custom environment (Car automation) (Course Project: DSC 414)
 Experimented with *DQN*, *PPO*, *TRPO* in a gymnasium environment created by us using the gymnasium primitives.
