@@ -15,7 +15,7 @@ I'm still learning, experimenting and building things. This website is where I'l
 
 ## What I'm working on right now
 
-### -> Navigation decision making model (Drosophila Brain)
+### -> Connectome-Constrained Visual Navigation Inspired by the Drosophila Central Complex
 Experimenting on Central complex of the connectome available to see, if we can develop a model which can navigate through challenging environments
 
 ### -> Sleep Stage Prediction
